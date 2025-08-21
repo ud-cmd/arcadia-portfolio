@@ -196,3 +196,96 @@
       ))
       true
     )
+
+    (if (> count u1)
+      (try! (initialize-portfolio-asset u1
+        (unwrap! (element-at tokens u1) ERR-INVALID-TOKEN)
+        (unwrap! (element-at percentages u1) ERR-INVALID-PERCENTAGE)
+        portfolio-id
+      ))
+      true
+    )
+
+    (if (> count u2)
+      (try! (initialize-portfolio-asset u2
+        (unwrap! (element-at tokens u2) ERR-INVALID-TOKEN)
+        (unwrap! (element-at percentages u2) ERR-INVALID-PERCENTAGE)
+        portfolio-id
+      ))
+      true
+    )
+
+    (if (> count u3)
+      (try! (initialize-portfolio-asset u3
+        (unwrap! (element-at tokens u3) ERR-INVALID-TOKEN)
+        (unwrap! (element-at percentages u3) ERR-INVALID-PERCENTAGE)
+        portfolio-id
+      ))
+      true
+    )
+
+    (if (> count u4)
+      (try! (initialize-portfolio-asset u4
+        (unwrap! (element-at tokens u4) ERR-INVALID-TOKEN)
+        (unwrap! (element-at percentages u4) ERR-INVALID-PERCENTAGE)
+        portfolio-id
+      ))
+      true
+    )
+
+    (if (> count u5)
+      (try! (initialize-portfolio-asset u5
+        (unwrap! (element-at tokens u5) ERR-INVALID-TOKEN)
+        (unwrap! (element-at percentages u5) ERR-INVALID-PERCENTAGE)
+        portfolio-id
+      ))
+      true
+    )
+
+    (if (> count u6)
+      (try! (initialize-portfolio-asset u6
+        (unwrap! (element-at tokens u6) ERR-INVALID-TOKEN)
+        (unwrap! (element-at percentages u6) ERR-INVALID-PERCENTAGE)
+        portfolio-id
+      ))
+      true
+    )
+
+    (if (> count u7)
+      (try! (initialize-portfolio-asset u7
+        (unwrap! (element-at tokens u7) ERR-INVALID-TOKEN)
+        (unwrap! (element-at percentages u7) ERR-INVALID-PERCENTAGE)
+        portfolio-id
+      ))
+      true
+    )
+
+    (if (> count u8)
+      (try! (initialize-portfolio-asset u8
+        (unwrap! (element-at tokens u8) ERR-INVALID-TOKEN)
+        (unwrap! (element-at percentages u8) ERR-INVALID-PERCENTAGE)
+        portfolio-id
+      ))
+      true
+    )
+
+    (if (> count u9)
+      (try! (initialize-portfolio-asset u9
+        (unwrap! (element-at tokens u9) ERR-INVALID-TOKEN)
+        (unwrap! (element-at percentages u9) ERR-INVALID-PERCENTAGE)
+        portfolio-id
+      ))
+      true
+    )
+
+    (ok true)
+  )
+)
+
+;; PUBLIC FUNCTIONS
+
+;; Create a new portfolio with a set of tokens and allocations
+(define-public (create-portfolio
+    (initial-tokens (list 10 principal))
+    (percentages (list 10 uint))
+  )
